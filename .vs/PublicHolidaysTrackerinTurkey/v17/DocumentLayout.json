@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Saitama\\Desktop\\emrah hoca \u00F6devleri\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF429352-DAC7-4B45-93CE-2B641ADBBBC8}|PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey.csproj|C:\\Users\\Saitama\\Desktop\\emrah hoca \u00F6devleri\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\publicholidaystrackerinturkey\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF429352-DAC7-4B45-93CE-2B641ADBBBC8}|PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey.csproj|solutionrelative:publicholidaystrackerinturkey\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF429352-DAC7-4B45-93CE-2B641ADBBBC8}|PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey.csproj|c:\\users\\saitama\\desktop\\emrah hoca \u00F6devleri\\publicholidaystrackerinturkey\\publicholidaystrackerinturkey\\publicholidaystrackerinturkey\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CF429352-DAC7-4B45-93CE-2B641ADBBBC8}|PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey.csproj|solutionrelative:publicholidaystrackerinturkey\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Saitama\\Desktop\\emrah hoca \u00F6devleri\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\App.config",
+              "RelativeDocumentMoniker": "PublicHolidaysTrackerinTurkey\\App.config",
+              "ToolTip": "C:\\Users\\Saitama\\Desktop\\emrah hoca \u00F6devleri\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\App.config",
+              "RelativeToolTip": "PublicHolidaysTrackerinTurkey\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-04T18:57:45.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Saitama\\Desktop\\emrah hoca \u00F6devleri\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\Program.cs",
+              "RelativeDocumentMoniker": "PublicHolidaysTrackerinTurkey\\Program.cs",
+              "ToolTip": "C:\\Users\\Saitama\\Desktop\\emrah hoca \u00F6devleri\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\PublicHolidaysTrackerinTurkey\\Program.cs",
+              "RelativeToolTip": "PublicHolidaysTrackerinTurkey\\Program.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAuwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:54:17.333Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
